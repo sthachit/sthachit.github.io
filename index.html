@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be My Valentine?</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #ffe6e6;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3em;
+            color: #d14787;
+        }
+        p {
+            font-size: 1.5em;
+            color: #333;
+        }
+        .buttons {
+            margin-top: 20px;
+        }
+        button {
+            font-size: 1.2em;
+            padding: 10px 20px;
+            margin: 0 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #d14787;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #a0356a;
+        }
+    </style>
+</head>
+<body>
+    <h1>Will You Be My Valentine?</h1>
+    <p>Would you like to say yes or no?</p>
+    <div class="buttons">
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+    </div>
+
+    <script>
+        // Add event listeners to buttons
+        document.getElementById('yesBtn').addEventListener('click', function() {
+            alert('Thank you! 😊');
+            // You can redirect or perform other actions here
+            // window.location.href = 'your-next-page.html';
+        });
+
+        document.getElementById('noBtn').addEventListener('click', function() {
+            alert('No worries! 😊');
+            // As per your instruction, proceed to the same action as 'Yes'
+            // window.location.href = 'your-next-page.html';
+        });
+    </script>
+</body>
+</html>
